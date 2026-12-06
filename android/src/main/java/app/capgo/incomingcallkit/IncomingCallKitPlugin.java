@@ -23,6 +23,7 @@ import com.getcapacitor.annotation.PermissionCallback;
 public class IncomingCallKitPlugin extends Plugin {
 
     static final String NOTIFICATIONS = "notifications";
+    private final String pluginVersion = "9.0.0";
 
     @Override
     public void load() {
@@ -108,7 +109,7 @@ public class IncomingCallKitPlugin extends Plugin {
     @PluginMethod
     public void getPluginVersion(final PluginCall call) {
         final JSObject result = new JSObject();
-        result.put("version", "android");
+        result.put("version", pluginVersion);
         call.resolve(result);
     }
 

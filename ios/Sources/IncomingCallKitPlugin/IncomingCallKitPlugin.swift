@@ -18,6 +18,7 @@ enum IncomingCallKitPluginError: LocalizedError {
 
 @objc(IncomingCallKitPlugin)
 public class IncomingCallKitPlugin: CAPPlugin, CAPBridgedPlugin {
+    private let pluginVersion: String = "9.0.0"
     public let identifier = "IncomingCallKitPlugin"
     public let jsName = "IncomingCallKit"
     public let pluginMethods: [CAPPluginMethod] = [
@@ -100,7 +101,7 @@ public class IncomingCallKitPlugin: CAPPlugin, CAPBridgedPlugin {
 
     @objc func getPluginVersion(_ call: CAPPluginCall) {
         call.resolve([
-            "version": implementation.pluginVersion()
+            "version": self.pluginVersion
         ])
     }
 

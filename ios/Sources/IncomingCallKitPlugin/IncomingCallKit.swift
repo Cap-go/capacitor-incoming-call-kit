@@ -164,11 +164,6 @@ public final class IncomingCallKit: NSObject {
         ]
     }
 
-    func pluginVersion() -> String {
-        Bundle(for: IncomingCallKitPlugin.self)
-            .infoDictionary?["CFBundleShortVersionString"] as? String ?? "ios"
-    }
-
     private func configureProvider() {
         let configuration = CXProviderConfiguration()
         configuration.supportsVideo = true
