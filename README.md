@@ -187,8 +187,6 @@ The repository includes [`example-app`](./example-app) with a small control pane
 - inspecting active calls,
 - and watching listener payloads in real time.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -199,6 +197,8 @@ The repository includes [`example-app`](./example-app) with a small control pane
 - [`@capgo/capacitor-twilio-voice`](https://github.com/Cap-go/capacitor-twilio-voice) ([docs](https://capgo.app/docs/plugins/twilio-voice/)) — Pair `capacitor-twilio-voice` with `capacitor-incoming-call-kit` for native CallKit / Android full-screen incoming call notifications.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
