@@ -23,7 +23,7 @@ import com.getcapacitor.annotation.PermissionCallback;
 public class IncomingCallKitPlugin extends Plugin {
 
     static final String NOTIFICATIONS = "notifications";
-    private final String pluginVersion = "9.0.1";
+    private final String pluginVersion = "9.0.2";
 
     @Override
     public void load() {

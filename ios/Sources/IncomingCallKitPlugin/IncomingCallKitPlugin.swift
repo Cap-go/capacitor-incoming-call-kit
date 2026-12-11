@@ -18,7 +18,7 @@ enum IncomingCallKitPluginError: LocalizedError {
 
 @objc(IncomingCallKitPlugin)
 public class IncomingCallKitPlugin: CAPPlugin, CAPBridgedPlugin {
-    private let pluginVersion: String = "9.0.1"
+    private let pluginVersion: String = "9.0.2"
     public let identifier = "IncomingCallKitPlugin"
     public let jsName = "IncomingCallKit"
     public let pluginMethods: [CAPPluginMethod] = [
