@@ -189,6 +189,17 @@ The repository includes [`example-app`](./example-app) with a small control pane
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/capacitor-rich-notifications`](https://github.com/Cap-go/capacitor-rich-notifications) ([docs](https://capgo.app/docs/plugins/rich-notifications/)) — Native incoming call UI via iOS CallKit and Android full-screen intent notifications. Use for VoIP incoming calls instead of standard local notifications.
+- [`@capgo/capacitor-twilio-video`](https://github.com/Cap-go/capacitor-twilio-video) ([docs](https://capgo.app/docs/plugins/twilio-video/)) — Standalone iOS CallKit + Android full-screen incoming call UI for any VoIP/WebRTC backend. Use with Twilio, LiveKit, Agora, or custom WebRTC to ring devices natively.
+- [`@capgo/capacitor-twilio-voice`](https://github.com/Cap-go/capacitor-twilio-voice) ([docs](https://capgo.app/docs/plugins/twilio-voice/)) — Pair `capacitor-twilio-voice` with `capacitor-incoming-call-kit` for native CallKit / Android full-screen incoming call notifications.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`showIncomingCall(...)`](#showincomingcall)
